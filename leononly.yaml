@@ -1,0 +1,207 @@
+mixed-port: 7890
+allow-lan: true
+bind-address: '*'
+mode: rule
+log-level: info
+external-controller: '127.0.0.1:9090'
+dns:
+    enable: true
+    ipv6: false
+    default-nameserver: [223.5.5.5, 119.29.29.29]
+    enhanced-mode: fake-ip
+    fake-ip-range: 198.18.0.1/16
+    use-hosts: true
+    nameserver: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query']
+    fallback: ['https://doh.dns.sb/dns-query', 'https://dns.cloudflare.com/dns-query', 'https://dns.twnic.tw/dns-query', 'tls://8.8.4.4:853']
+    fallback-filter: { geoip: true, ipcidr: [240.0.0.0/4, 0.0.0.0/32] }
+
+proxies:
+  - { name: '🇸🇬 LeonINC监管网络-新加坡 1', type: vless, server: guonei.xrsvip.cloudflarework.com, port: 6422, uuid: 9971fba3-e288-40a7-95c4-72675d14ce81, network: tcp, udp: true, flow: xtls-rprx-vision, tls: true, client-fingerprint: chrome, servername: www.cctv.com, reality-opts: { public-key: 2XN10XHJEWWdtrmmfagdx0h4jANx7wXtMJxEq3pqUgc, short-id: abcd29 } }
+  - { name: '🇸🇬 LeonINC监管网络-新加坡 2', type: vless, server: guonei.xrsvip.cloudflarework.com, port: 6423, uuid: 9971fba3-e288-40a7-95c4-72675d14ce81, network: tcp, udp: true, flow: xtls-rprx-vision, tls: true, client-fingerprint: chrome, servername: www.cctv.com, reality-opts: { public-key: _sT-rfHrZ-bLdGFD8VNYeBDtc7jwlcy5K8xt3b__oFs, short-id: abcd30 } }
+  - { name: '🇺🇸 LeonINC监管网络-美国 1', type: vless, server: guonei.xrsvip.cloudflarework.com, port: 6496, uuid: 9971fba3-e288-40a7-95c4-72675d14ce81, network: tcp, udp: true, flow: xtls-rprx-vision, tls: true, client-fingerprint: chrome, servername: www.cctv.com, reality-opts: { public-key: '-gE-rsUs3xjXhW99IIxUr9Lg2osPRm6EBPW9XuqFSmo', short-id: abbebd } }
+  - { name: '🇺🇸 LeonINC监管网络-美国 2', type: vless, server: guonei.xrsvip.cloudflarework.com, port: 6497, uuid: 9971fba3-e288-40a7-95c4-72675d14ce81, network: tcp, udp: true, flow: xtls-rprx-vision, tls: true, client-fingerprint: chrome, servername: www.cctv.com, reality-opts: { public-key: _iVwcFelu4ggZ6e9tnggP4BZW6_RT1gYnkKLazyqBTA, short-id: ed8d55 } }
+  - { name: '🇯🇵 LeonINC监管网络-日本 1', type: vless, server: guonei.xrsvip.cloudflarework.com, port: 6400, uuid: 9971fba3-e288-40a7-95c4-72675d14ce81, network: tcp, udp: true, flow: xtls-rprx-vision, tls: true, client-fingerprint: chrome, servername: www.cctv.com, reality-opts: { public-key: 4rP4aWmPo-JJZJQI6jRMSNBSpeucKKTNPHfzUBkTzXk, short-id: a03d19 } }
+  - { name: '🇯🇵 LeonINC监管网络-日本 2', type: vless, server: guonei.xrsvip.cloudflarework.com, port: 6401, uuid: 9971fba3-e288-40a7-95c4-72675d14ce81, network: tcp, udp: true, flow: xtls-rprx-vision, tls: true, client-fingerprint: chrome, servername: www.cctv.com, reality-opts: { public-key: SwMQjrE24dOwmf4WSnGU3dGlrIlUmaa8nhgJC1ODZxY, short-id: 8f0601 } }
+  - { name: '🇹🇼 LeonINC监管网络-台湾 1', type: vless, server: guonei.xrsvip.cloudflarework.com, port: 6408, uuid: 9971fba3-e288-40a7-95c4-72675d14ce81, network: tcp, udp: true, flow: xtls-rprx-vision, tls: true, client-fingerprint: chrome, servername: www.cctv.com, reality-opts: { public-key: Lsua0Z-skuRfm86ZUlDshQvFwtRD4Ko4JLEnnuBs5jA, short-id: abcd15 } }
+  - { name: '🇹🇼 LeonINC监管网络-台湾 2', type: vless, server: guonei.xrsvip.cloudflarework.com, port: 6409, uuid: 9971fba3-e288-40a7-95c4-72675d14ce81, network: tcp, udp: true, flow: xtls-rprx-vision, tls: true, client-fingerprint: chrome, servername: www.cctv.com, reality-opts: { public-key: zCoPNLepbjDPaliyjaP9uVba6ERcGp77AK_Q3yDBvww, short-id: abcd16 } }
+  - { name: '🇭🇰 LeonINC监管网络-香港 1', type: vless, server: guonei.xrsvip.cloudflarework.com, port: 6413, uuid: 9971fba3-e288-40a7-95c4-72675d14ce81, network: tcp, udp: true, flow: xtls-rprx-vision, tls: true, client-fingerprint: chrome, servername: www.cctv.com, reality-opts: { public-key: eJouXud312FXBFzXL529xg7FPgRCUCLlgacy8o53oXk, short-id: abcd20 } }
+  - { name: '🇭🇰 LeonINC监管网络-香港 2', type: vless, server: guonei.xrsvip.cloudflarework.com, port: 6414, uuid: 9971fba3-e288-40a7-95c4-72675d14ce81, network: tcp, udp: true, flow: xtls-rprx-vision, tls: true, client-fingerprint: chrome, servername: www.cctv.com, reality-opts: { public-key: Mywe-51zicEA-AVC9A2qXJRud5WZsn0kgXWPNvPumgg, short-id: abcd21 } }
+
+proxy-groups:
+  - { name: 总代理, type: select, proxies: [自动选择, 香港节点, 台湾节点, 日本节点, 新加坡节点, 美国节点, 故障转移, DIRECT] }
+  - { name: 国外服务, type: select, proxies: [总代理, 自动选择, 美国节点, 日本节点, 新加坡节点, 香港节点, 故障转移] }
+  - { name: 国内服务, type: select, proxies: [DIRECT, 总代理] }
+  - { name: 局域网, type: select, proxies: [DIRECT, 国内服务] }
+  - { name: AI服务, type: select, proxies: [国外服务, 美国节点, 日本节点, 新加坡节点, 香港节点, 自动选择, DIRECT] }
+  - { name: 流媒体, type: select, proxies: [国外服务, 香港节点, 日本节点, 美国节点, 新加坡节点, 台湾节点, 自动选择, DIRECT] }
+  - { name: Telegram, type: select, proxies: [国外服务, 香港节点, 日本节点, 新加坡节点, 美国节点, 自动选择] }
+  - { name: YouTube, type: select, proxies: [国外服务, 香港节点, 日本节点, 美国节点, 自动选择] }
+  - { name: TikTok, type: select, proxies: [国外服务, 日本节点, 美国节点, 新加坡节点, 自动选择] }
+  - { name: Netflix, type: select, proxies: [国外服务, 新加坡节点, 日本节点, 美国节点, 香港节点, 自动选择] }
+  - { name: Disney+, type: select, proxies: [国外服务, 新加坡节点, 日本节点, 美国节点, 香港节点, 自动选择] }
+  - { name: Spotify, type: select, proxies: [国外服务, 香港节点, 日本节点, 新加坡节点, 美国节点, 自动选择] }
+  - { name: GitHub, type: select, proxies: [国外服务, 美国节点, 日本节点, 新加坡节点, 自动选择, DIRECT] }
+  - { name: 微软服务, type: select, proxies: [DIRECT, 国外服务, 美国节点, 日本节点, 自动选择] }
+  - { name: 苹果服务, type: select, proxies: [DIRECT, 国外服务, 香港节点, 日本节点, 自动选择] }
+  - { name: 下载服务, type: select, proxies: [国外服务, 自动选择, 美国节点, 日本节点, 新加坡节点, DIRECT] }
+  - { name: 漏网之鱼, type: select, proxies: [国外服务, 总代理, 自动选择, DIRECT, 故障转移] }
+  - { name: 自动选择, type: url-test, proxies: [香港节点, 台湾节点, 日本节点, 新加坡节点, 美国节点], url: 'http://www.gstatic.com/generate_204', interval: 300, tolerance: 50 }
+  - { name: 故障转移, type: fallback, proxies: [香港节点, 台湾节点, 日本节点, 新加坡节点, 美国节点], url: 'http://www.gstatic.com/generate_204', interval: 300 }
+  - { name: 香港节点, type: url-test, proxies: ['🇭🇰 LeonINC监管网络-香港 1', '🇭🇰 LeonINC监管网络-香港 2'], url: 'http://www.gstatic.com/generate_204', interval: 300, tolerance: 50 }
+  - { name: 台湾节点, type: url-test, proxies: ['🇹🇼 LeonINC监管网络-台湾 1', '🇹🇼 LeonINC监管网络-台湾 2'], url: 'http://www.gstatic.com/generate_204', interval: 300, tolerance: 50 }
+  - { name: 日本节点, type: url-test, proxies: ['🇯🇵 LeonINC监管网络-日本 1', '🇯🇵 LeonINC监管网络-日本 2'], url: 'http://www.gstatic.com/generate_204', interval: 300, tolerance: 50 }
+  - { name: 新加坡节点, type: url-test, proxies: ['🇸🇬 LeonINC监管网络-新加坡 1', '🇸🇬 LeonINC监管网络-新加坡 2'], url: 'http://www.gstatic.com/generate_204', interval: 300, tolerance: 50 }
+  - { name: 美国节点, type: url-test, proxies: ['🇺🇸 LeonINC监管网络-美国 1', '🇺🇸 LeonINC监管网络-美国 2'], url: 'http://www.gstatic.com/generate_204', interval: 300, tolerance: 50 }
+
+rules:
+  - 'DOMAIN,www.cloudflarework.com,DIRECT'
+  - 'DOMAIN-SUFFIX,lan,局域网'
+  - 'DOMAIN-SUFFIX,local,局域网'
+  - 'IP-CIDR,127.0.0.0/8,局域网'
+  - 'IP-CIDR,172.16.0.0/12,局域网'
+  - 'IP-CIDR,192.168.0.0/16,局域网'
+  - 'IP-CIDR,10.0.0.0/8,局域网'
+  - 'IP-CIDR,100.64.0.0/10,局域网'
+  - 'IP-CIDR,224.0.0.0/4,局域网'
+  - 'IP-CIDR6,fe80::/10,局域网'
+  - 'DOMAIN-SUFFIX,openwrt.org,国内服务'
+  - 'DOMAIN-SUFFIX,openclash.dev,国内服务'
+  - 'DOMAIN-SUFFIX,services.googleapis.cn,国外服务'
+  - 'DOMAIN-SUFFIX,xn--ngstr-lra8j.com,国外服务'
+  - 'DOMAIN-SUFFIX,githubusercontent.com,GitHub'
+  - 'DOMAIN-SUFFIX,github.com,GitHub'
+  - 'DOMAIN-SUFFIX,githubassets.com,GitHub'
+  - 'DOMAIN-SUFFIX,ghcr.io,GitHub'
+  - 'DOMAIN-SUFFIX,api.github.com,GitHub'
+  - 'DOMAIN-SUFFIX,raw.githubusercontent.com,GitHub'
+  - 'DOMAIN-SUFFIX,chatgpt.com,AI服务'
+  - 'DOMAIN-SUFFIX,openai.com,AI服务'
+  - 'DOMAIN-SUFFIX,oaistatic.com,AI服务'
+  - 'DOMAIN-SUFFIX,cdn.oaistatic.com,AI服务'
+  - 'DOMAIN-SUFFIX,auth0.openai.com,AI服务'
+  - 'DOMAIN-SUFFIX,anthropic.com,AI服务'
+  - 'DOMAIN-SUFFIX,claude.ai,AI服务'
+  - 'DOMAIN-SUFFIX,perplexity.ai,AI服务'
+  - 'DOMAIN-SUFFIX,poe.com,AI服务'
+  - 'DOMAIN-SUFFIX,grok.com,AI服务'
+  - 'DOMAIN-SUFFIX,x.ai,AI服务'
+  - 'DOMAIN-SUFFIX,gemini.google.com,AI服务'
+  - 'DOMAIN-SUFFIX,bard.google.com,AI服务'
+  - 'DOMAIN-SUFFIX,copilot.microsoft.com,AI服务'
+  - 'DOMAIN,copilot.microsoft.com,AI服务'
+  - 'DOMAIN,copilot.bing.com,AI服务'
+  - 'DOMAIN-SUFFIX,sora.com,AI服务'
+  - 'DOMAIN-KEYWORD,telegram,Telegram'
+  - 'DOMAIN-SUFFIX,t.me,Telegram'
+  - 'DOMAIN-SUFFIX,tdesktop.com,Telegram'
+  - 'DOMAIN-SUFFIX,telegra.ph,Telegram'
+  - 'DOMAIN-SUFFIX,telegram.org,Telegram'
+  - 'IP-CIDR,91.108.4.0/22,Telegram,no-resolve'
+  - 'IP-CIDR,91.108.8.0/21,Telegram,no-resolve'
+  - 'IP-CIDR,91.108.16.0/22,Telegram,no-resolve'
+  - 'IP-CIDR,91.108.56.0/22,Telegram,no-resolve'
+  - 'IP-CIDR,149.154.160.0/20,Telegram,no-resolve'
+  - 'IP-CIDR6,2001:67c:4e8::/48,Telegram,no-resolve'
+  - 'IP-CIDR6,2001:b28:f23d::/48,Telegram,no-resolve'
+  - 'IP-CIDR6,2001:b28:f23f::/48,Telegram,no-resolve'
+  - 'DOMAIN-KEYWORD,youtube,YouTube'
+  - 'DOMAIN-SUFFIX,googlevideo.com,YouTube'
+  - 'DOMAIN-SUFFIX,youtu.be,YouTube'
+  - 'DOMAIN-SUFFIX,ytimg.com,YouTube'
+  - 'DOMAIN-SUFFIX,ytimg.l.google.com,YouTube'
+  - 'DOMAIN-KEYWORD,netflix,Netflix'
+  - 'DOMAIN-SUFFIX,nflxvideo.net,Netflix'
+  - 'DOMAIN-SUFFIX,nflximg.net,Netflix'
+  - 'DOMAIN-SUFFIX,nflximg.com,Netflix'
+  - 'DOMAIN-SUFFIX,nflxso.net,Netflix'
+  - 'DOMAIN-SUFFIX,nflxext.com,Netflix'
+  - 'DOMAIN-SUFFIX,disneyplus.com,Disney+'
+  - 'DOMAIN-SUFFIX,disney-plus.net,Disney+'
+  - 'DOMAIN-SUFFIX,bamgrid.com,Disney+'
+  - 'DOMAIN-SUFFIX,dssott.com,Disney+'
+  - 'DOMAIN-SUFFIX,tiktok.com,TikTok'
+  - 'DOMAIN-SUFFIX,tiktokv.com,TikTok'
+  - 'DOMAIN-SUFFIX,ibytedtos.com,TikTok'
+  - 'DOMAIN-SUFFIX,byteoversea.com,TikTok'
+  - 'DOMAIN-SUFFIX,spotify.com,Spotify'
+  - 'DOMAIN-SUFFIX,scdn.co,Spotify'
+  - 'DOMAIN-SUFFIX,spoti.fi,Spotify'
+  - 'DOMAIN-SUFFIX,onedrive.com,微软服务'
+  - 'DOMAIN-SUFFIX,live.com,微软服务'
+  - 'DOMAIN-SUFFIX,microsoft.com,微软服务'
+  - 'DOMAIN-SUFFIX,microsoftonline.com,微软服务'
+  - 'DOMAIN-SUFFIX,office.com,微软服务'
+  - 'DOMAIN-SUFFIX,office365.com,微软服务'
+  - 'DOMAIN-KEYWORD,officecdn,微软服务'
+  - 'DOMAIN-SUFFIX,apple.com,苹果服务'
+  - 'DOMAIN-SUFFIX,icloud.com,苹果服务'
+  - 'DOMAIN-SUFFIX,icloud-content.com,苹果服务'
+  - 'DOMAIN-SUFFIX,me.com,苹果服务'
+  - 'DOMAIN-SUFFIX,mzstatic.com,苹果服务'
+  - 'DOMAIN-SUFFIX,blobstore.apple.com,苹果服务'
+  - 'DOMAIN-SUFFIX,apple-relay.akamaized.net,苹果服务'
+  - 'DOMAIN-SUFFIX,apple-relay.fastly-edge.com,苹果服务'
+  - 'DOMAIN-SUFFIX,apple-relay.apple.com,苹果服务'
+  - 'DOMAIN-SUFFIX,apple-relay.cloudflare.com,苹果服务'
+  - 'DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net,苹果服务'
+  - 'DOMAIN,gspe1-ssl.ls.apple.com,苹果服务'
+  - 'DOMAIN-SUFFIX,steamcommunity.com,下载服务'
+  - 'DOMAIN-SUFFIX,steampowered.com,下载服务'
+  - 'DOMAIN-SUFFIX,epicgames.com,下载服务'
+  - 'DOMAIN-SUFFIX,battle.net,国外服务'
+  - 'DOMAIN-SUFFIX,blizzard.com,国外服务'
+  - 'DOMAIN-SUFFIX,m-team.cc,国外服务'
+  - 'DOMAIN-SUFFIX,getpricetag.com,国外服务'
+  - 'DOMAIN-SUFFIX,notion.so,国外服务'
+  - 'DOMAIN-SUFFIX,notion.site,国外服务'
+  - 'DOMAIN-KEYWORD,google,国外服务'
+  - 'DOMAIN-KEYWORD,gmail,国外服务'
+  - 'DOMAIN-KEYWORD,facebook,国外服务'
+  - 'DOMAIN-KEYWORD,twitter,国外服务'
+  - 'DOMAIN-KEYWORD,instagram,国外服务'
+  - 'DOMAIN-KEYWORD,whatsapp,国外服务'
+  - 'DOMAIN-KEYWORD,dropbox,国外服务'
+  - 'DOMAIN-KEYWORD,amazon,国外服务'
+  - 'DOMAIN-SUFFIX,baidu.com,国内服务'
+  - 'DOMAIN-SUFFIX,baidubcr.com,国内服务'
+  - 'DOMAIN-SUFFIX,bdstatic.com,国内服务'
+  - 'DOMAIN-SUFFIX,yunjiasu-cdn.net,国内服务'
+  - 'DOMAIN-SUFFIX,taobao.com,国内服务'
+  - 'DOMAIN-SUFFIX,alicdn.com,国内服务'
+  - 'DOMAIN-SUFFIX,bilibili.com,国内服务'
+  - 'DOMAIN-SUFFIX,bilibili.tv,国内服务'
+  - 'DOMAIN-SUFFIX,biliapi.com,国内服务'
+  - 'DOMAIN-SUFFIX,biliapi.net,国内服务'
+  - 'DOMAIN-SUFFIX,iqiyi.com,国内服务'
+  - 'DOMAIN-SUFFIX,iqiyipic.com,国内服务'
+  - 'DOMAIN-SUFFIX,youku.com,国内服务'
+  - 'DOMAIN-SUFFIX,qq.com,国内服务'
+  - 'DOMAIN-SUFFIX,wechat.com,国内服务'
+  - 'DOMAIN-SUFFIX,weixin.qq.com,国内服务'
+  - 'DOMAIN-SUFFIX,jd.com,国内服务'
+  - 'DOMAIN-SUFFIX,jd.hk,国内服务'
+  - 'DOMAIN-SUFFIX,mi.com,国内服务'
+  - 'DOMAIN-SUFFIX,miui.com,国内服务'
+  - 'DOMAIN-SUFFIX,miwifi.com,国内服务'
+  - 'DOMAIN-SUFFIX,douban.com,国内服务'
+  - 'DOMAIN-SUFFIX,doubanio.com,国内服务'
+  - 'DOMAIN-SUFFIX,douyu.com,国内服务'
+  - 'DOMAIN-SUFFIX,huya.com,国内服务'
+  - 'DOMAIN-SUFFIX,ctrip.com,国内服务'
+  - 'DOMAIN-SUFFIX,12306.cn,国内服务'
+  - 'DOMAIN-SUFFIX,gov.cn,国内服务'
+  - 'DOMAIN-SUFFIX,edu.cn,国内服务'
+  - 'DOMAIN-SUFFIX,download.jetbrains.com,国内服务'
+  - 'DOMAIN,officecdn-microsoft-com.akamaized.net,国内服务'
+  - 'DOMAIN,images-cn.ssl-images-amazon.com,国内服务'
+  - 'DOMAIN,blzddist1-a.akamaihd.net,国内服务'
+  - 'DOMAIN,file-igamecj.akamaized.net,国内服务'
+  - 'DOMAIN,speedtest.macpaw.com,国内服务'
+  - 'DOMAIN,safebrowsing.urlsec.qq.com,国内服务'
+  - 'DOMAIN,safebrowsing.googleapis.com,国内服务'
+  - 'DOMAIN,injections.adguard.org,国内服务'
+  - 'DOMAIN,local.adguard.org,局域网'
+  - 'DOMAIN-SUFFIX,cn,国内服务'
+  - 'DOMAIN-KEYWORD,-cn,国内服务'
+  - 'GEOIP,CN,国内服务'
+  - 'MATCH,国外服务'
